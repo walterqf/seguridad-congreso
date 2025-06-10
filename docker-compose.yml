@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  nuxt-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: seguridad
+    volumes:
+      - .:/app  # Sincroniza el código local con el contenedor
+      - /app/node_modules  # Evita conflictos con node_modules de la máquina host
+    ports:
+      - "3000:3000"
+    environment:
+      - NUXT_HOST=0.0.0.0
+      - NUXT_PORT=3000
+      - NUXT_DEVTOOLS=true
+    command: npm run dev

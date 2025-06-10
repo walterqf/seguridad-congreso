@@ -1,0 +1,24 @@
+# Usa una imagen base oficial de Node.js
+FROM node:18-alpine
+
+# Establece el directorio de trabajo en el contenedor
+WORKDIR /app
+
+# Copia package.json y package-lock.json (si existe)
+COPY package*.json ./
+
+# Instala dependencias sin generar caché innecesario
+RUN npm install
+
+# Copia todo el código del proyecto
+COPY . .
+
+# Expone el puerto de Nuxt
+EXPOSE 3000
+
+# Configura la variable de entorno para que Nuxt escuche todos los dispositivos
+ENV NUXT_HOST=0.0.0.0
+ENV NUXT_PORT=3000
+
+# Comando para correr Nuxt en desarrollo
+CMD ["npm", "run", "dev"]

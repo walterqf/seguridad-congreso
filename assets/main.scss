@@ -1,0 +1,205 @@
+$family: "Poppins", apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans,
+  Ubuntu, Cantarell, "Helvetica Neue";
+
+@use "vuetify" with (
+  $body-font-family: $family
+);
+
+:root {
+  font-family: "Inter", sans-serif;
+}
+@supports (font-variation-settings: normal) {
+  :root {
+    font-family: "Inter var", sans-serif;
+  }
+}
+
+// Reset link styles
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+// Override the textfield's radius
+.v-text-field {
+  .v-field__outline__start {
+    border-radius: 10px 0 0 10px !important;
+  }
+  .v-field__outline__end {
+    border-radius: 0 10px 10px 0 !important;
+  }
+}
+
+.v-btn {
+  font-weight: 700 !important;
+}
+.label {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 6px;
+  display: inline-block;
+  cursor: pointer;
+}
+// Theme gradients
+.gradient {
+  &.primary {
+    color: white;
+    background: linear-gradient(
+      318deg,
+      rgba(67, 56, 202, 1) 12%,
+      rgba(79, 70, 229, 1) 38%,
+      rgba(99, 102, 241, 1) 100%
+    ) !important;
+  }
+  &.cancel {
+    // color: #1e293b;
+    background: linear-gradient(
+      318deg,
+      rgba(203, 213, 225, 1) 12%,
+      rgba(226, 232, 240, 1) 38%,
+      rgba(241, 245, 249, 1) 100%
+    ) !important;
+  }
+  &.success {
+    color: white;
+    background: linear-gradient(
+      318deg,
+      rgba(21, 128, 61, 1) 12%,
+      rgba(22, 163, 74, 1) 38%,
+      rgba(34, 197, 94, 1) 100%
+    ) !important;
+  }
+  &.info {
+    color: white;
+    background: linear-gradient(
+      318deg,
+      rgba(30, 64, 175, 1) 12%,
+      rgba(37, 99, 235, 1) 38%,
+      rgba(59, 130, 246, 1) 100%
+    ) !important;
+  }
+  &.warn {
+    color: white;
+    background: linear-gradient(
+      318deg,
+      rgba(180, 83, 9, 1) 12%,
+      rgba(217, 119, 6, 1) 38%,
+      rgba(245, 158, 11, 1) 100%
+    ) !important;
+  }
+  &.error {
+    color: white;
+    background: linear-gradient(
+      318deg,
+      rgba(153, 27, 27, 1) 12%,
+      rgba(220, 38, 38, 1) 38%,
+      rgba(248, 113, 113, 1) 100%
+    ) !important;
+  }
+  &.gray {
+    color: white;
+    background: linear-gradient(
+      318deg,
+      rgba(30, 41, 59, 1) 12%,
+      rgba(44, 55, 74, 1) 38%,
+      rgba(71, 85, 105, 1) 100%
+    ) !important;
+  }
+}
+// -----aca inicia 
+
+/* Estilos personalizados para SweetAlert2 con colores de Metronic */
+.swal2-icon {
+  /* Error */
+  &.swal2-error {
+      border-color: rgba(246, 78, 96, 0.3) !important; /* Usa tu color success en RGB */
+      color: var(--bs-danger);
+  }
+
+  .swal2-x-mark-line {
+      background-color: rgba(var(--bs-danger), 0.75);
+  }
+
+  /* Success */
+  &.swal2-success {
+      border-color:#1bc5bd  !important;
+      color: #1bc5bd !important;
+  }
+
+  .swal2-success-line {
+      background-color: #1bc5bd  !important;
+  }
+
+  .swal2-success-ring {
+      border-color:#1bc5bd  !important;
+  }
+
+  /* Info */
+  &.swal2-info {
+      border-color: var(--bs-info);
+      color: var(--bs-info);
+  }
+
+  /* Question */
+  &.swal2-question {
+      border-color: #1bc5bd ;
+      color: #1bc5bd ;
+  }
+
+  /* Cambiar el color del círculo y check en success */
+.swal2-success {
+  border-color:#1bc5bd !important;
+  color: #1bc5bd  !important;
+}
+
+.swal2-success-ring {
+  border-color: rgba(27, 197, 189, 0.3) !important; /* Usa tu color success en RGB */
+}
+
+.swal2-success-line-tip,
+.swal2-success-line-long {
+  background-color: #1bc5bd !important;
+}
+
+}
+.v-btn {
+  text-transform: none !important;
+}
+
+// Estilos personalizados del Tour js
+
+.vuetify-tour {
+  background: var(--v-theme-surface);
+  color: var(--v-theme-on-surface);
+  border-radius: 8px;
+  box-shadow: var(--v-shadow-4);
+  padding: 16px;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* 🎨 Botón tonal */
+.vuetify-tour .introjs-button {
+  background: rgba(var(--v-theme-primary), 0.15);
+  color: var(--v-theme-primary);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: none;
+  transition: 0.3s;
+}
+
+.vuetify-tour .introjs-button:hover {
+  background: rgba(var(--v-theme-primary), 0.25);
+}
+
+
+
+// fin de clases para tour 
+
+.hover-text {
+  transition: color 0.3s;
+}
+
+.hover-text:hover {
+  color: #03A9F4 !important;
+}
